@@ -15,3 +15,5 @@ Game Jam 团队项目。负责 Unity 玩法原型与规则配置，参与串联�
 ## Windows 试玩
 
 已公开的试玩包会列在本仓库的 Releases 页面。下载对应项目的 Windows ZIP，完整解压后运行 EXE。
+
+- [胞界漂流 · Windows 试玩下载](https://github.com/HHHlx233ff/game-design-portfolio/releases/tag/cellbound-drift-win-v1)
